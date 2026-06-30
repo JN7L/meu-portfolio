@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Jonas Lima</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="menu-container">
+            <h1 class="logo">Jonas Lima</h1>
+
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#formacao">Formação</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#contato">Contato</a>
+
+                <button id="btn-tema">
+                    🌙 Alternar Tema
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Sobre Mim -->
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+
+            <p>
+                Olá! Meu nome é <strong>Jonas Lima</strong>, tenho
+                <strong>19 anos</strong> e sou apaixonado por tecnologia e por
+                tudo o que ela é capaz de transformar.
+            </p>
+
+            <p>
+                Minha trajetória começou com a conclusão do
+                <strong>Curso Técnico em Administração</strong>, onde desenvolvi
+                habilidades como organização, comunicação, trabalho em equipe e
+                resolução de problemas. Atualmente, curso
+                <strong>Engenharia de Software</strong>, uma área que me motiva
+                diariamente a aprender, enfrentar novos desafios e evoluir como
+                profissional.
+            </p>
+
+            <p>
+                Estou sempre em busca de novos conhecimentos, estudando
+                tecnologias, desenvolvendo projetos e aperfeiçoando minhas
+                habilidades para criar soluções modernas, funcionais e que
+                proporcionem uma ótima experiência aos usuários. Acredito que
+                desenvolver software vai muito além de escrever códigos: é
+                entender problemas, criar soluções e transformar ideias em
+                realidade.
+            </p>
+
+            <p>
+                Nos meus momentos livres gosto de praticar esportes,
+                principalmente jogar futebol. É uma forma de manter o equilíbrio,
+                cuidar da saúde e renovar as energias.
+            </p>
+
+            <p>
+                Este portfólio reúne alguns dos projetos que venho desenvolvendo
+                durante minha jornada de estudos. Cada um deles representa meu
+                crescimento, dedicação e vontade de evoluir continuamente como
+                desenvolvedor de software.
+            </p>
+        </section>
+
+        <!-- Formação -->
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+
+            <ul>
+                <li>
+                    <strong>Engenharia de Software</strong><br>
+                    Centro Universitário — 2025 • Cursando
+                </li>
+
+                <li>
+                    <strong>Técnico em Administração</strong><br>
+                    Concluído
+                </li>
+
+                <li>
+                    <strong>Idiomas</strong><br>
+                    Português (Nativo)<br>
+                    Inglês (Básico)
+                </li>
+            </ul>
+        </section>
+
+        <!-- Portfólio -->
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+
+            <p>
+                Abaixo estão alguns dos projetos que desenvolvi durante meus
+                estudos.
+            </p>
+
+            <div class="lista-projetos">
+
+                <article class="projeto">
+                    <h3>Jogo da Velha</h3>
+
+                    <p>
+                        Aplicação desenvolvida com HTML, CSS e JavaScript,
+                        contendo interface responsiva, lógica completa do jogo e
+                        sistema de reinício da partida.
+                    </p>
+
+                    <a href="https://github.com/seuusuario"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Ver Repositório
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato">
+            <h2>Contato</h2>
+
+            <p>
+                Gostou do meu trabalho? Entre em contato pelo formulário abaixo.
+            </p>
+
+            <form id="meuFormulario">
+
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="5"
+                        required></textarea>
+                </div>
+
+                <button type="submit">
+                    Enviar Mensagem
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

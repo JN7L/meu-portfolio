@@ -1,0 +1,92 @@
+/* Configuracoes de cores padrao (Tema Claro) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 70px 20px 20px 20px; /* Margem superior para o menu fixo não cobrir o texto */
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* Classes para o Tema Escuro */
+body.modo-escuro {
+    background-color: #222222;
+    color: #f0f0f0;
+}
+
+/* Estilo do Menu */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0056b3;
+    padding: 15px;
+    z-index: 100;
+}
+
+body.modo-escuro header {
+    background-color: #111111;
+}
+
+.menu-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#btn-tema {
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+/* Estilizacao das secoes */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    border-bottom: 1px solid #cccccc;
+}
+
+/* Layout dos cartoes do portfolio */
+.lista-projetos {
+    display: flex;
+    gap: 20px;
+}
+
+.projeto {
+    border: 1px solid #999999;
+    padding: 15px;
+    width: 50%;
+}
+
+/* Formulario */
+form input, form textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.9rem;
+    color: #666666;
+}
